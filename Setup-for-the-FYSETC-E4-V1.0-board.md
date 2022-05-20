@@ -1,4 +1,10 @@
-The FYSETC E4 board is a quite small 3D-printer board that is well suited for replacing defective Mainboards of Skywatcher Mounts or generally upgrading them to OnStepX.
+The FYSETC E4 board is a compact (size 90mm x 67mm) 3D-printer board that is well suited for replacing defective Mainboards of Skywatcher Mounts or generally upgrading them to OnStepX.
+
+It comes with 
+
+ESP32 WROOM 32 module 
+16M flash
+4 * TMC2209 stepper drivers solderd on-board
 
 It does not have enough external pins to allow for every possible feature of OnStepX but the most relevant usecases can be covered.
 
