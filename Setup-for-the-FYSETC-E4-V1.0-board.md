@@ -33,7 +33,9 @@ SERIAL_A_BAUD_DEFAULT = 9600
 ### TXD/RXD as serial communication pins
 When communication over the built in USB-to-serial adapter is not required then serial communication can be done with those pins and SDA/SCL pins can be used for other purposes. The limitation of this configuration is that when a new firmware needs to be flashed the jumpers need to be removed for flashing.
 You will need to set this configuration:
-```DRIVER_UART_HARDWARE_SERIAL = ALT```
-```SERIAL_A_BAUD_DEFAULT = OFF```
+```
+DRIVER_UART_HARDWARE_SERIAL = ALT
+SERIAL_A_BAUD_DEFAULT = OFF
+```
 ![E4-txrx](https://user-images.githubusercontent.com/6280531/171491883-0e2b67d2-597d-49de-8755-f805e9e67ae4.png)
 
